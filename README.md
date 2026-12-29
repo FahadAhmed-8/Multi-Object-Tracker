@@ -2,19 +2,21 @@
 
 ---
 
+![Tracked players in a football match](output/screenshots/frame_001000.png)
+
 ## What This Project Does
 
 This pipeline takes a public sports video, detects all players/subjects in every frame using **YOLOv8**, assigns each a **unique persistent ID** using **ByteTrack**, and outputs an annotated video where every subject is tracked with a consistent numbered label throughout the entire video.
 
-**Example input:** A 3-minute cricket/football match clip from YouTube
+**Example input:** A 3-minute football match clip from YouTube
 **Example output:** Same video with coloured bounding boxes, ID labels like `ID:3 0.89`, and motion trails showing each player's recent path
 
 ---
 
 ## Source Video
 
-**Video URL:** [PASTE YOUR YOUTUBE LINK HERE]
-**Sport/Category:** [Cricket / Football / Other]
+**Video URL:** https://youtu.be/LbyMhRQy5eE
+**Sport/Category:** Football
 **Duration:** ~3–5 minutes
 **Why this video:** Multiple moving subjects, real-world challenges (occlusion, camera motion, similar jerseys)
 
@@ -38,8 +40,8 @@ This pipeline takes a public sports video, detects all players/subjects in every
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/multi-object-tracker.git
-cd multi-object-tracker
+git clone https://github.com/FahadAhmed-8/Multi-Object-Tracker.git
+cd Multi-Object-Tracker
 ```
 
 ### 2. Create a virtual environment (recommended)
